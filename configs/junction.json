@@ -1,0 +1,10 @@
+{
+  "model": "yolov8n.pt",
+  "confidence": 0.35,
+  "fps": 30,
+  "stop_line": [[0, 420], [1280, 420]],
+  "metres_per_pixel": 0.05,
+  "speed_limit_kmph": 50,
+  "allowed_direction": "down",
+  "output_dir": "output"
+}
