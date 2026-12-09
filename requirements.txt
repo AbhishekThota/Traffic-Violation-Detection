@@ -1,0 +1,6 @@
+ultralytics>=8.2
+opencv-python>=4.9
+numpy>=1.26
+pytest>=8.0
+# optional: read number plates
+# easyocr>=1.7
